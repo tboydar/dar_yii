@@ -1,65 +1,12 @@
-Yii Web Programming Framework
-=============================
+# Yii 1.1 應用程式與部落格範例
 
-Thank you for choosing Yii - a high-performance component-based PHP framework.
+這份 2014 年的練習包含兩個名稱相近的目錄。想了解文章和留言如何運作，可以直接從 [demos/blog](demos/blog/) 開始。想看一個基本的 Yii 應用程式，則從 [blog](blog/) 開始。
 
-[![Build Status](https://secure.travis-ci.org/yiisoft/yii.png)](http://travis-ci.org/yiisoft/yii)
+| 入口 | 主要內容 | 建議閱讀 |
+| --- | --- | --- |
+| [blog/index.php](blog/index.php) | 首頁、聯絡表單、登入頁 | [SiteController](blog/protected/controllers/SiteController.php)、[站台設定](blog/protected/config/main.php) |
+| [demos/blog/index.php](demos/blog/index.php) | 文章與留言 | [PostController](demos/blog/protected/controllers/PostController.php)、[CommentController](demos/blog/protected/controllers/CommentController.php)、[SQLite 結構](demos/blog/protected/data/schema.sqlite.sql) |
 
-INSTALLATION
-------------
+兩個入口都載入同一份 [Yii 框架](framework/)，[YiiBase](framework/YiiBase.php) 回報的版本為 `1.1.15-dev`。`blog/` 使用框架範本內附的測試資料。請只在隔離環境研究這份舊版程式。
 
-Please make sure the release file is unpacked under a Web-accessible
-directory. You shall see the following files and directories:
-
-      demos/               demos
-      framework/           framework source files
-      requirements/        requirement checker
-      CHANGELOG            describing changes in every Yii release
-      LICENSE              license of Yii
-      README               this file
-      UPGRADE              upgrading instructions
-
-
-REQUIREMENTS
-------------
-
-The minimum requirement by Yii is that your Web server supports
-PHP 5.1.0 or above. Yii has been tested with Apache HTTP server
-on Windows and Linux operating systems.
-
-Please access the following URL to check if your Web server reaches
-the requirements by Yii, assuming "YiiPath" is where Yii is installed:
-
-      http://hostname/YiiPath/requirements/index.php
-
-
-QUICK START
------------
-
-Yii comes with a command line tool called "yiic" that can create
-a skeleton Yii application for you to start with.
-
-On command line, type in the following commands:
-
-        $ cd YiiPath/framework                (Linux)
-        cd YiiPath\framework                  (Windows)
-
-        $ ./yiic webapp ../testdrive          (Linux)
-        yiic webapp ..\testdrive              (Windows)
-
-The new Yii application will be created at "YiiPath/testdrive".
-You can access it with the following URL:
-
-        http://hostname/YiiPath/testdrive/index.php
-
-
-WHAT's NEXT
------------
-
-Please visit the project website for tutorials, class reference
-and join discussions with other Yii users.
-
-
-
-The Yii Developer Team
-http://www.yiiframework.com
+Yii 開發團隊的 [原始安裝與入門說明](README)、[版本紀錄](CHANGELOG) 和 [授權](LICENSE) 仍保留在根目錄。
